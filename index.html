@@ -1,0 +1,924 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./styles/all.min.css">
+    <link rel="stylesheet" href="./styles/splide.min.css">
+    <link rel="stylesheet" href="./styles/style.css">
+    <title>JS final-project</title>
+</head>
+
+<body>
+
+    <!-- nav strat -->
+    <nav>
+        <div class="logo">
+            <img src="./assists/images/logo.png" alt="">
+            <img src="./assists/images/logo-2.svg" alt="">
+        </div>
+
+        <ul>
+            <li>
+                <a href="index.html">Home</a>
+            </li>
+            <li>
+                <a href="shop.html">Shop</a>
+            </li>
+            <li>
+                <a href="#">Offers</a>
+            </li>
+            <li>
+                <a href="#">Order Now</a>
+            </li>
+            <li>
+                <a href="#">Reviews</a>
+            </li>
+        </ul>
+
+        <div>
+            <button class="btn">
+                log-in / sign-in
+            </button>
+        </div>
+
+        <div class="mobile-list-btn">
+            <i class="fa-solid fa-bars-staggered"></i>
+        </div>
+
+        <div class="mobile-links">
+            <div>
+                <a href="index.html">Home</a>
+            </div>
+            <div>
+                <a href="shop.html">Shop</a>
+            </div>
+            <div>
+                <a href="#">Offers</a>
+            </div>
+            <div>
+                <a href="#">Order Now</a>
+            </div>
+            <div>
+                <a href="#">Reviews</a>
+            </div>
+
+            <div>
+                <button class="btn">
+                    log-in / sign-in
+                </button>
+            </div>
+        </div>
+    </nav>
+    <!-- nav end -->
+
+    <!-- hero start -->
+    <section class="hero">
+
+        <div class="container">
+
+
+            <div class="splide hero-slider">
+                <div class="splide__track">
+                    <ul class="splide__list">
+
+                        <li class="splide__slide">
+                            <div class="hero-info">
+                                <span>
+                                    Fast & Hot Burger Delivery
+                                </span>
+
+                                <h1>
+                                    Order Healthy & Fresh Food Any Time
+                                </h1>
+
+                                <p>
+                                    Maecenas tempus, tellus eget condimentum rhoncus, sem quam semper libero, sit amet
+                                    adipiscing sem neque sed ipsum.
+                                </p>
+
+                                <button class="btn">
+                                    explore more!
+                                </button>
+
+                            </div>
+                        </li>
+
+                        <li class="splide__slide">
+                            <div class="hero-info">
+                                <span>
+                                    Fast & Hot Burger Delivery
+                                </span>
+
+                                <h1>
+                                    Order Healthy & Fresh Food Any Time
+                                </h1>
+
+                                <p>
+                                    Maecenas tempus, tellus eget condimentum rhoncus, sem quam semper libero, sit amet
+                                    adipiscing sem neque sed ipsum.
+                                </p>
+
+                                <button class="btn">
+                                    explore more!
+                                </button>
+
+                            </div>
+                        </li>
+
+                        <li class="splide__slide">
+                            <div class="hero-info">
+                                <span>
+                                    Fast & Hot Burger Delivery
+                                </span>
+
+                                <h1>
+                                    Order Healthy & Fresh Food Any Time
+                                </h1>
+
+                                <p>
+                                    Maecenas tempus, tellus eget condimentum rhoncus, sem quam semper libero, sit amet
+                                    adipiscing sem neque sed ipsum.
+                                </p>
+
+                                <button class="btn">
+                                    explore more!
+                                </button>
+
+                            </div>
+                        </li>
+
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="super">
+            <h2>
+                Super <span>Delicious</span>
+            </h2>
+
+            <div class="splide slider">
+
+                <div class="splide__track">
+                    <div class="splide__list super-list">
+
+
+
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="super-offers">
+                <div class="left">
+                    <img src="./assists/images/offer-1.png" alt="">
+                </div>
+
+                <div class="right">
+                    <img src="./assists/images/offer-2.png" alt="">
+                </div>
+            </div>
+
+            <div class="slider-control">
+                <button class="prev">
+                    <i class="fa-solid fa-angle-left"></i>
+                </button>
+                <button class="next">
+                    <i class="fa-solid fa-angle-right"></i>
+                </button>
+            </div>
+
+        </div>
+
+        <!-- <div class="hero-info">
+            <span>
+                Fast & Hot Burger Delivery
+            </span>
+
+            <h1>
+                Order Healthy & Fresh Food Any Time
+            </h1>
+
+            <p>
+                Maecenas tempus, tellus eget condimentum rhoncus, sem quam semper libero, sit amet adipiscing sem neque sed ipsum.
+            </p>
+
+            <button class="btn">
+                explore more!
+            </button>
+
+        </div> -->
+
+    </section>
+    <!-- hero end -->
+
+    <!-- cart start -->
+    <button class="cart-btn">
+        <i class="fa-solid fa-basket-shopping"></i>
+    </button>
+
+    <div class="cart">
+
+        <div class="close-btn">
+            <i class="fa-solid fa-xmark"></i>
+        </div>
+
+        <h2>Your <span>Order</span></h2>
+
+        <span id="cartMessage">No Product In The Cart !</span>
+
+        <aside>
+
+        </aside>
+
+        <div class="total">
+            <span>Final Price</span>
+            <b id="total">$0.00</b>
+        </div>
+
+    </div>
+    <!-- cart end -->
+
+    <!-- top-rest start -->
+    <div class="top-rest">
+
+        <div class="title">
+            <p>
+                Top Restaurants
+            </p>
+
+            <h2>
+                Papular Restaurant
+            </h2>
+
+        </div>
+
+
+        <div class="top">
+
+            <div class="card">
+                <img src="./assists/images/res-1.jpg">
+                <img src="./assists/images/res-shape.png" class="reshape">
+
+                <div class="card-body">
+                    <span>
+                        <i class="fa-solid fa-clock"></i>
+                        12:01 am - 11:59 pm
+                    </span>
+
+                    <h3>
+                        Organic Arcadian Food
+                    </h3>
+
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                </div>
+
+                <div class="card-footer">
+                    <i class="fa-solid fa-paper-plane"></i>
+                    <span>
+                        Link road, Model Town,
+                    </span>
+
+                    <div class="logo">
+                        <img src="./assists/images/res-1(logo).jpg" alt="">
+                    </div>
+                </div>
+
+            </div>
+            <div class="card">
+                <img src="./assists/images/res-2.jpg">
+                <img src="./assists/images/res-shape.png" class="reshape">
+
+                <div class="card-body">
+                    <span>
+                        <i class="fa-solid fa-clock"></i>
+                        Restaurant Closed Today
+                    </span>
+
+                    <h3>
+                        Aromi Lounge
+                    </h3>
+
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                </div>
+
+                <div class="card-footer">
+                    <i class="fa-solid fa-paper-plane"></i>
+                    <span>
+
+                        1784 Willow Creek Drive,
+                    </span>
+
+                    <div class="logo">
+                        <img src="./assists/images/res-2(logo).png" alt="">
+                    </div>
+                </div>
+
+            </div>
+            <div class="card">
+                <img src="./assists/images/res-3.jpg">
+                <img src="./assists/images/res-shape.png" class="reshape">
+
+                <div class="card-body">
+                    <span>
+                        <i class="fa-solid fa-clock"></i>
+                        8:00 am - 10:53 am
+                    </span>
+
+                    <h3>
+                        Tasty Food Pizza
+                    </h3>
+
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                </div>
+
+                <div class="card-footer">
+                    <i class="fa-solid fa-paper-plane"></i>
+                    <span>
+                        47 W 13th St, New York,
+                    </span>
+
+                    <div class="logo">
+                        <img src="./assists/images/res-3(logo).png" alt="">
+                    </div>
+                </div>
+
+            </div>
+            <div class="card">
+                <img src="./assists/images/res-4.jpg">
+                <img src="./assists/images/res-shape.png" class="reshape">
+
+                <div class="card-body">
+                    <span>
+                        <i class="fa-solid fa-clock"></i>
+                        11:40 pm - 11:30 pm
+                    </span>
+
+                    <h3>
+                        Food Chef Italian
+                    </h3>
+
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                </div>
+
+                <div class="card-footer">
+                    <i class="fa-solid fa-paper-plane"></i>
+                    <span>
+                        Suite# 3, Abu Dhabi,
+                    </span>
+
+                    <div class="logo">
+                        <img src="./assists/images/res-4(logo).png" alt="">
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="middle">
+            <div class="left">
+                <img src="./assists/images/offer-2.png" alt="">
+            </div>
+
+            <div class="right">
+                <img src="./assists/images/offer-1.png" alt="">
+            </div>
+        </div>
+
+        <div class="bottom">
+            <div class="card">
+                <img src="./assists/images/res-5.jpg">
+                <img src="./assists/images/res-shape.png" class="reshape">
+
+                <div class="card-body">
+                    <span>
+                        <i class="fa-solid fa-clock"></i>
+                        12:09 am - 11:12 pm
+                    </span>
+
+                    <h3>
+                        Toni Food Hub
+                    </h3>
+
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                </div>
+
+                <div class="card-footer">
+                    <i class="fa-solid fa-paper-plane"></i>
+                    <span>
+                        Street 5, Oaxaca, Sonora,
+                    </span>
+
+                    <div class="logo">
+                        <img src="./assists/images/res-5(logo).png" alt="">
+                    </div>
+                </div>
+
+            </div>
+            <div class="card">
+                <img src="./assists/images/res-6.jpg">
+                <img src="./assists/images/res-shape.png" class="reshape">
+
+                <div class="card-body">
+                    <span>
+                        <i class="fa-solid fa-clock"></i>
+                        12:06 am - 11:57 pm
+                    </span>
+
+                    <h3>
+                        Masterchef Chinese Food
+                    </h3>
+
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                </div>
+
+                <div class="card-footer">
+                    <i class="fa-solid fa-paper-plane"></i>
+                    <span>
+                        Suite# 2 Street 5 Main
+                    </span>
+
+                    <div class="logo">
+                        <img src="./assists/images/res-6(logo).png" alt="">
+                    </div>
+                </div>
+
+            </div>
+            <div class="card">
+                <img src="./assists/images/res-7.jpg">
+                <img src="./assists/images/res-shape.png" class="reshape">
+
+                <div class="card-body">
+                    <span>
+                        <i class="fa-solid fa-clock"></i>
+                        Restaurant Closed Today
+                    </span>
+
+                    <h3>
+                        Burgervil Food Processer
+                    </h3>
+
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                </div>
+
+                <div class="card-footer">
+                    <i class="fa-solid fa-paper-plane"></i>
+                    <span>
+                        Suite# 6, Abu Dhabi, UAE,
+                    </span>
+
+                    <div class="logo">
+                        <img src="./assists/images/res-7(logo).png" alt="">
+                    </div>
+                </div>
+
+            </div>
+            <div class="card">
+                <img src="./assists/images/res-8.jpg">
+                <img src="./assists/images/res-shape.png" class="reshape">
+
+                <div class="card-body">
+                    <span>
+                        <i class="fa-solid fa-clock"></i>
+                        12:01 am - 11:45 pm
+                    </span>
+
+                    <h3>
+                        Fun Chicken Meals
+                    </h3>
+
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                </div>
+
+                <div class="card-footer">
+                    <i class="fa-solid fa-paper-plane"></i>
+                    <span>
+                        Street 6 Park Avenue,
+                    </span>
+
+                    <div class="logo">
+                        <img src="./assists/images/res-8(logo).png" alt="">
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+    <!-- top-rest end -->
+
+    <!-- special start -->
+    <div class="special">
+        <div class="left">
+            <img src="./assists/images/special-offer.png" alt="">
+            <img src="./assists/images/save-50.png" alt="">
+        </div>
+
+        <div class="right">
+            <span>
+                Free Home Delivery 30 min
+            </span>
+
+            <h2>
+                Our Special Offer Going On This Week
+            </h2>
+
+            <p>
+                Maecenas tempus, tellus eget condimentum rhoncus, sem quam semper libero, sit amet adipiscing sem neque
+                sed ipsum. Nam quam nunc, blandit vel, luctus pulvinar, hendrerit id, lorem.
+            </p>
+
+            <div class="names">
+                <div class="Nleft">
+                    <span>
+                        <i class="fa-solid fa-check-double"></i>
+                        Cremini Mushrooms
+                    </span>
+                    <span>
+                        <i class="fa-solid fa-check-double"></i>
+                        Cheddar Cheese
+                    </span>
+                    <span>
+                        <i class="fa-solid fa-check-double"></i>
+                        Pepperoni Slices
+                    </span>
+                    <span>
+                        <i class="fa-solid fa-check-double"></i>
+                        Mozzarella Cheese
+                    </span>
+
+                </div>
+                <div class="Nright">
+                    <span>
+                        <i class="fa-solid fa-check-double"></i>
+                        Homemade Marinara
+                    </span>
+                    <span>
+                        <i class="fa-solid fa-check-double"></i>
+                        Extra Virgin Olive Oil
+                    </span>
+                    <span>
+                        <i class="fa-solid fa-check-double"></i>
+                        Parmesan Cheese
+                    </span>
+                    <span>
+                        <i class="fa-solid fa-check-double"></i>
+                        italian seasoning
+                    </span>
+
+                </div>
+
+            </div>
+
+            <div class="btns">
+                <button class="btn">
+                    Search Now
+                </button>
+                <button class="btn-rev">
+                    Order Food
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+    <!-- special end -->
+
+    <!-- chat start -->
+    <div class="chat">
+        <div class="title">
+            <span>
+                Our Testimonial
+            </span>
+            <h2>
+                Customers are Saying Something Foodie
+            </h2>
+        </div>
+
+        <div class="chat-container">
+            <div class="message">
+                <div class="message-body">
+                    <p>
+                        "Pizza crust was crisp yet airy, toppings generously loaded, and the blend of herbs felt like
+                        magic. Didn’t expect much, but I’m low-key obsessed after the first slice.Next level! Honestly
+                        felt "
+                    </p>
+
+                    <img src="./assists/images/quoto-1.png" alt="">
+                    <img src="./assists/images/quoto-2.png" alt="">
+
+                </div>
+                <div class="message-footer">
+                    <div class="left">
+                        <img src="./assists/images/person-1.png" alt="">
+                    </div>
+                    <div class="right">
+                        <b>
+                            Kamran Javed
+                        </b>
+                        <span>
+                            Web Developer
+                        </span>
+                    </div>
+
+                </div>
+
+            </div>
+            <div class="message">
+                <div class="message-body">
+                    <p>
+                        "Pizza crust was crisp yet airy, toppings generously loaded, and the blend of herbs felt like
+                        magic. Didn’t expect much, but I’m low-key obsessed after the first slice.Next level! Honestly
+                        felt "
+                    </p>
+
+                    <img src="./assists/images/quoto-1.png" alt="">
+                    <img src="./assists/images/quoto-2.png" alt="">
+
+                </div>
+                <div class="message-footer">
+                    <div class="left">
+                        <img src="./assists/images/person-1.png" alt="">
+                    </div>
+                    <div class="right">
+                        <b>
+                            Kamran Javed
+                        </b>
+                        <span>
+                            Web Developer
+                        </span>
+                    </div>
+
+                </div>
+
+            </div>
+            <div class="message">
+                <div class="message-body">
+                    <p>
+                        "Pizza crust was crisp yet airy, toppings generously loaded, and the blend of herbs felt like
+                        magic. Didn’t expect much, but I’m low-key obsessed after the first slice.Next level! Honestly
+                        felt "
+                    </p>
+
+                    <img src="./assists/images/quoto-1.png" alt="">
+                    <img src="./assists/images/quoto-2.png" alt="">
+
+                </div>
+                <div class="message-footer">
+                    <div class="left">
+                        <img src="./assists/images/person-1.png" alt="">
+                    </div>
+                    <div class="right">
+                        <b>
+                            Kamran Javed
+                        </b>
+                        <span>
+                            Web Developer
+                        </span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+    <!-- chat end -->
+
+    <!-- offers start -->
+    <div class="offers">
+        <div class="left">
+            <img src="./assists/images/banner-1.png" alt="">
+            <img src="./assists/images/banner-2.png" alt="">
+        </div>
+
+        <div class="middle">
+            <img src="./assists/images/banner-3.png" alt="">
+        </div>
+
+        <div class="right">
+            <img src="./assists/images/banner-4.png" alt="">
+            <img src="./assists/images/banner-5.png" alt="">
+        </div>
+    </div>
+    <!-- offers end -->
+
+    <!-- take-away start -->
+    <div class="take-away">
+        <img src="./assists/images/chat-bg.png" alt="">
+
+        <div class="left">
+            <span>
+                Dine In Or Take Away
+            </span>
+
+            <h2>
+                Get Your Order 24/7 Right At Your Doorsteps
+            </h2>
+
+            <p>
+                Plant-based diets may offer an advantage over those that are not plant-based with respect to prevention
+                and management of diabetes...
+            </p>
+
+            <div class="btns">
+                <button class="btn">
+                    Search Now
+                </button>
+
+                <button class="btn-rev">
+                    Order Food
+                </button>
+            </div>
+        </div>
+
+        <div class="right">
+            <img src="./assists/images/delevery.png" alt="">
+            <img src="./assists/images/save-10.png" alt="">
+        </div>
+    </div>
+    <!-- take-away end -->
+
+    <!-- footer start -->
+    <footer>
+        <div class="top">
+            <div class="info">
+                <img src="./assists/images/logo.png" alt="">
+
+                <p>
+                    One is to focus on the quality of your meat. If you can call out organic beef, sustainable farming.
+                </p>
+
+                <span>
+                    <b>Phone :</b>+92300-400-2333
+                </span>
+
+                <span>
+                    <b>Email :</b>restaurant@gmail.com
+                </span>
+
+                <div class="icons">
+                    <i class="fa-brands fa-facebook-f"></i>
+                    <i class="fa-brands fa-twitter"></i>
+                    <i class="fa-brands fa-square-linkedin"></i>
+                    <i class="fa-brands fa-youtube"></i>
+                </div>
+            </div>
+
+            <div class="service">
+                <h2>
+                    Our Service
+                </h2>
+                <a href="index.html">Home</a>
+                <a href="shop.html">Shop</a>
+                <a href="#">Offers</a>
+                <a href="#">Order Now</a>
+                <a href="#">Reviews</a>
+            </div>
+
+            <div class="news">
+                <h2>
+                    Latest News
+                </h2>
+
+                <div class="cards">
+                    <div class="card">
+                        <img src="./assists/images/footer-1.jpg" alt="">
+
+                        <div class="card-body">
+                            <span>
+                                Grilled Chicken & kabab with tomato Sauce
+                            </span>
+
+                            <p>
+                                March 19, 2021
+                            </p>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="./assists/images/footer-2.jpg" alt="">
+
+                        <div class="card-body">
+                            <span>
+                                Hot & Air Fryer Creamy Chicken Bolls
+                            </span>
+
+                            <p>
+                                March 19, 2021
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="links">
+                <h2>
+                    Useful Links
+                </h2>
+
+                <a href="#">All Vendors</a>
+                <a href="#">Home 1</a>
+                <a href="#">Home 2</a>
+                <a href="#">Home 3</a>
+                <a href="#">Pricing Plan</a>
+            </div>
+        </div>
+
+        <div class="bottom">
+            <p>
+                Copyright 2025 © Theme Created By Scriptsbundle All Rights Reserved
+            </p>
+        </div>
+    </footer>
+    <!-- footer end -->
+
+    <!-- toaster start -->
+    <div class="toaster">
+        <p class="message">
+            <span></span>
+            <b></b>
+        </p>
+
+        <div class="icon">
+
+
+        </div>
+    </div>
+    <!-- toaster end -->
+
+    <!-- delete warning start -->
+    <div class="del-warning">
+        <p class="message">
+            are you sure you want to delete <span></span> ?
+        </p>
+
+        <div class="actions">
+            <button class="btn">yes,delete</button>
+            <button class="btn-rev">no</button>
+        </div>
+    </div>
+    <!-- delete warning end -->
+
+
+
+
+
+    <script src="./scripts/splide.min.js"></script>
+    <script src="./scripts/main.js"></script>
+</body>
+
+</html>
